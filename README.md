@@ -14,7 +14,7 @@ Chat with your documents — powered by a multi-step agent that **routes**, **re
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_Store-FF6B6B?style=flat-square)](https://www.trychroma.com/)
 
-[Live Demo](https://agentic-rag-bot-beryl.vercel.app) · [Report Bug](../../issues) · [Request Feature](../../issues)
+[Live Demo](https://agentic-rag-bot-beryl.vercel.app) · [Report Bug](../../issues) · [Request Feature](../../issues) · [Video demo]([../../issues](https://drive.google.com/file/d/1rWUwlewmwo53zHaviTp9tgnARBqoRj5j/view?usp=sharing)) 
 
 </div>
 
